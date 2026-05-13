@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Amahle Tutoring Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7ff;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#4f46e5;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#4f46e5;
+}
+
+/* HERO SECTION */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 8%;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:20px;
+    color:#1e1b4b;
+}
+
+.hero-text span{
+    color:#4f46e5;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+    color:#555;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 28px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#4f46e5;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#372fcf;
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+    border:2px solid #4f46e5;
+    color:#4f46e5;
+    background:transparent;
+}
+
+.btn-secondary:hover{
+    background:#4f46e5;
+    color:white;
+}
+
+.hero-image{
+    flex:1;
+    min-width:300px;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:500px;
+}
+
+/* SUBJECTS */
+
+.section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#1e1b4b;
+}
+
+.section-title p{
+    color:#666;
+    margin-top:10px;
+}
+
+.subject-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#4f46e5;
+}
+
+.card p{
+    color:#555;
+    line-height:1.7;
+}
+
+/* WHY CHOOSE */
+
+.why{
+    background:#4f46e5;
+    color:white;
+    border-radius:40px;
+    margin:50px 8%;
+    padding:70px;
+}
+
+.why h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.why-box{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(5px);
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:50px;
+    border-radius:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.contact h2{
+    margin-bottom:20px;
+    color:#1e1b4b;
+    font-size:40px;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+    color:#555;
+}
+
+.contact a{
+    color:#4f46e5;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:60px;
+    padding:30px;
+    text-align:center;
+    background:#1e1b4b;
+    color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero-text h1{
+    font-size:42px;
+}
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">Amahle Tutoring</div>
+
+    <ul>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#why">Why Choose Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Helping Young Minds <span>Grow & Succeed</span>
+        </h1>
+
+        <p>
+            Affordable and friendly tutoring for primary school learners.
+            Helping students improve confidence, marks, understanding,
+            and study habits in a comfortable learning environment.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Book A Lesson</a>
+
+            <a href="#subjects" class="btn btn-secondary">View Subjects</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Student">
+
+    </div>
+
+</section>
+
+<!-- SUBJECTS -->
+
+<section class="section" id="subjects">
+
+    <div class="section-title">
+        <h2>Subjects Offered</h2>
+
+        <p>
+            Fun, engaging and supportive lessons designed for primary school learners.
+        </p>
+    </div>
+
+    <div class="subject-grid">
+
+        <div class="card">
+            <h3>📚 PSW</h3>
+
+            <p>
+                Helping learners understand Personal and Social Wellbeing,
+                confidence, communication and important life skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>➗ Mathematics</h3>
+
+            <p>
+                Step-by-step explanations to make maths easier,
+                more enjoyable and less stressful for learners.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔬 Natural Science</h3>
+
+            <p>
+                Interactive learning that helps children understand science,
+                experiments and the world around them.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Geography</h3>
+
+            <p>
+                Making geography exciting through maps, environments,
+                weather, landforms and real-world learning.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE -->
+
+<section class="why" id="why">
+
+    <h2>Why Choose Amahle Tutoring?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-box">
+            <h3>⭐ Patient Teaching</h3>
+
+            <p>
+                Every learner learns differently, and lessons are adjusted
+                to help each child feel comfortable and confident.
+            </p>
+        </div>
+
+        <div class="why-box">
+            <h3>📈 Academic Growth</h3>
+
+            <p>
+                Focused support to improve understanding,
+                marks, homework and exam preparation.
+            </p>
+        </div>
+
+        <div class="why-box">
+            <h3>💻 Flexible Learning</h3>
+
+            <p>
+                Online and nearby tutoring options available
+                for convenience and flexibility.
+            </p>
+        </div>
+
+        <div class="why-box">
+            <h3>🌟 Positive Environment</h3>
+
+            <p>
+                Lessons designed to motivate learners and
+                make studying feel encouraging and enjoyable.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+    <div class="contact-box">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Ready to help your child improve and succeed 🌸
+        </p>
+
+        <p>
+            📞 <strong>Phone:</strong>
+            <a href="tel:0722078925">072 207 8925</a>
+        </p>
+
+        <p>
+            📧 <strong>Email:</strong>
+            <a href="mailto:amahlekhumalo170@gmail.com">
+                amahlekhumalo170@gmail.com
+            </a>
+        </p>
+
+        <p>
+            📍 Durban, South Africa
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Amahle Tutoring Academy | Empowering Young Learners
+    </p>
+
+</footer>
+
+</body>
+</html>
